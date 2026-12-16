@@ -56,7 +56,7 @@ code{background:#1b0a37;padding:2px 6px;border-radius:6px;overflow-wrap:anywhere
 <body>
 <header>
   <h1>Mi <span>Hitster</span></h1>
-  <div class="hdr"><button class="icon" id="bMode">🃏 Baraja</button><button class="icon" id="bSettings" aria-label="Ajustes">⚙</button></div>
+  <div class="hdr"><button class="icon hidden" id="bMode">🃏 Baraja</button><button class="icon" id="bSettings" aria-label="Ajustes">⚙</button></div>
 </header>
 <main>
   <div id="msg" class="err hidden" role="alert"></div>
@@ -149,6 +149,7 @@ const SCOPES = 'user-modify-playback-state user-read-playback-state user-read-cu
 const REDIRECT = location.origin + location.pathname;
 const DB_URLS = ['gameset_database.json', 'https://hitster.jumboplay.com/hitster-assets/gameset_database.json'];
 let triedAuto = false;
+const PAGE_MODE = 'scan';
 const DEFAULT_CLIENT = 'a7ac2655f8834edb974a7136c1856f3f';
 try { if (!localStorage.getItem('mh_client')) localStorage.setItem('mh_client', JSON.stringify(DEFAULT_CLIENT)); } catch {}
 
@@ -406,7 +407,7 @@ async function loadDevices() {
 }
 
 /* ---------- baraja digital ---------- */
-const deckMode = () => ls.get('mode') === 'deck';
+const deckMode = () => PAGE_MODE === 'deck';
 let card = ls.get('deckCard', null);   // {sku, num, id}
 function newCard() {
   const sku = ls.get('set'), set = DB && DB.sets[sku];
