@@ -452,7 +452,11 @@ async function originalYear(title, artist) {
   const v = ys.filter(y => y > 1900);
   return v.length ? Math.min(...v) : null;
 }
+let YEARS = null;
+async function loadYears() { if (YEARS) return YEARS; try { const r = await fetch('years.json', { cache: 'no-cache' }); if (r.ok) YEARS = await r.json(); } catch {} return YEARS; }
 $('bAnswer').onclick = async () => {
+  const Y = await loadYears(), e = Y && card && Y[card.id];
+  if (e) { showMsg(''); $('dY').textContent = e[0] || '¿?'; $('dT').textContent = e[1]; $('dA').textContent = e[2]; $('dBack').classList.remove('hidden'); return; }
   if (!ls.get('tok')) { showMsg('Para ver la respuesta, este móvil tiene que iniciar sesión con Spotify (Ajustes → Escáner → Iniciar sesión).'); return; }
   let t = null;
   try { t = await api('/tracks/' + card.id); } catch {}
