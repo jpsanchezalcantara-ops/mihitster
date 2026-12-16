@@ -2,6 +2,7 @@ import json, re, time, os, unicodedata, urllib.request, urllib.parse, urllib.err
 UA = 'MiHitster/1.0 (https://github.com/jpsanchezalcantara-ops/mihitster)'
 BUA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36'
 last = [0.0]
+ERR = [0]
 def get(url, ua, tries=6, gap=0.0):
     for i in range(tries):
         w = last[0] + gap - time.time()
@@ -13,6 +14,7 @@ def get(url, ua, tries=6, gap=0.0):
                 return r.read().decode('utf-8')
         except urllib.error.HTTPError as e:
             if e.code == 404: return None
+            ERR[0] += 1
             time.sleep(2 + 2 * i)
         except Exception:
             time.sleep(2 + 2 * i)
@@ -44,39 +46,27 @@ def orig_year(title, artist):
     ys = [y for y in ys if y > 1900]
     return min(ys) if ys else None
 def main():
-    db = json.load(open('gameset_database.json'))
-    ids = []
-    for g in db['gamesets']:
-        if 'spain' in (g['gameset_data'].get('gameset_language') or '').lower():
-            for c in g['gameset_data']['cards']:
-                if c['Spotify'] not in ids: ids.append(c['Spotify'])
-    print('canciones:', len(ids), flush=True)
-    years, changes, miss = {}, [], 0
-    for n, i in enumerate(ids, 1):
-        h = get('https://open.spotify.com/embed/track/' + i, BUA, tries=3, gap=0.2)
-        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h or '', re.S)
-        try:
-            e = json.loads(m.group(1))['props']['pageProps']['state']['data']['entity']
-        except Exception:
-            miss += 1; continue
-        title = e.get('name') or e.get('title') or ''
-        artists = [a.get('name', '') for a in e.get('artists') or []]
-        sy = int(((e.get('releaseDate') or {}).get('isoString') or '0000')[:4] or 0)
-        my = orig_year(title, artists[0]) if artists and title else None
+    meta = json.load(open('meta.json'))
+    print('canciones:', len(meta), flush=True)
+    years, changes, nomb = {}, [], 0
+    t0 = time.time()
+    for n, (i, title, a0, arts, sy) in enumerate(meta, 1):
+        my = orig_year(title, a0) if title and a0 else None
+        if not my: nomb += 1
         y = min(my, sy) if (my and sy) else (my or sy)
-        years[i] = [y, clean(title) or title, ', '.join(artists)]
-        if sy and y and y != sy: changes.append((sy - y, clean(title) or title, ', '.join(artists), sy, y))
-        if n % 100 == 0:
-            print(n, 'hechas', flush=True)
+        years[i] = [y, clean(title) or title, arts]
+        if sy and y and y != sy: changes.append((sy - y, clean(title) or title, arts, sy, y))
+        if n % 50 == 0:
+            print(n, 'hechas · cambios', len(changes), '· sin MB', nomb, '· errores MB', ERR[0], '· %.0f s' % (time.time() - t0), flush=True)
             json.dump(years, open('years.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     json.dump(years, open('years.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     changes.sort(reverse=True)
     with open('years_report.md', 'w') as f:
-        f.write('# Revisión de años\n\nCanciones: %d · revisadas: %d · sin datos de Spotify: %d · año cambiado: %d\n\n' % (len(ids), len(years), miss, len(changes)))
-        f.write('## Cambian más de 10 años (revisar)\n\n')
+        f.write('# Revisi\u00f3n de a\u00f1os\n\nCanciones: %d \u00b7 sin datos en MusicBrainz: %d \u00b7 a\u00f1o cambiado: %d\n\n' % (len(meta), nomb, len(changes)))
+        f.write('## Cambian m\u00e1s de 10 a\u00f1os (revisar)\n\n')
         for d, t, a, sy, y in changes:
-            if d > 10: f.write('- %s — %s: Spotify %d → %d\n' % (t, a, sy, y))
+            if d > 10: f.write('- %s \u2014 %s: Spotify %d \u2192 %d\n' % (t, a, sy, y))
         f.write('\n## Resto de cambios\n\n')
         for d, t, a, sy, y in changes:
-            if d <= 10: f.write('- %s — %s: Spotify %d → %d\n' % (t, a, sy, y))
+            if d <= 10: f.write('- %s \u2014 %s: Spotify %d \u2192 %d\n' % (t, a, sy, y))
 if __name__ == '__main__': main()
