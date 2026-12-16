@@ -15,11 +15,14 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - Tubular Bells — Mike Oldfield: Spotify 2023 → 1973
 - Nel Blu Dipinto Di Blu — Domenico Modugno: Spotify 2008 → 1958
 - Gimme Some Lovin' — The Spencer Davis Group: Spotify 2015 → 1966
+- El Porompompero — Manolo Escobar: Spotify 2007 → 1958
 - Piel Canela — Los Panchos: Spotify 2012 → 1964
 - Lola — Los Brincos: Spotify 2015 → 1967
 - Una Lagrima — Peret: Spotify 2015 → 1968
 - En el Amor Todo Es Empezar (A far l'amore comincia tu) — Raffaella Carrà: Spotify 2022 → 1976
 - Mi Barba Tiene Tres Pelos — MILIKI, GABY, Fofo: Spotify 2016 → 1971
+- Good Vibrations — The Beach Boys: Spotify 2011 → 1966
+- Dile — Luis Aguile: Spotify 2008 → 1963
 - Chica Ye ye — Conchita Velasco: Spotify 2009 → 1965
 - Stayin Alive — Bee Gees: Spotify 2020 → 1977
 - Night Fever — Bee Gees: Spotify 2020 → 1977
@@ -29,11 +32,11 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - La Felicidad — Palito Ortega: Spotify 2009 → 1967
 - Tu Vuo Fà L'Americano — Renato Carosone: Spotify 1995 → 1954
 - Hard to Say I'm Sorry — Chicago: Spotify 2023 → 1982
-- Good Vibrations — The Beach Boys: Spotify 2011 → 1970
 - Entre Dos Aguas — Paco de Lucía: Spotify 2014 → 1973
 - Soy rebelde — Jeanette: Spotify 2011 → 1971
 - Señora azul — Canovas, Rodrigo, Adolfo Y Guzman: Spotify 2014 → 1974
 - September — Earth, Wind & Fire: Spotify 2018 → 1978
+- Return to Sender — Elvis Presley: Spotify 2002 → 1962
 - Physical — Olivia Newton-John: Spotify 2021 → 1981
 - Congratulations — Cliff Richard: Spotify 2008 → 1968
 - Un Ramito de Violetas — Cecilia: Spotify 2013 → 1974
@@ -45,6 +48,7 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - Las flechas del amor — Karina: Spotify 2007 → 1970
 - I Feel Love — Donna Summer: Spotify 2014 → 1977
 - El Jardín Prohibido — Sandro Giacobbe: Spotify 2016 → 1979
+- Tequila — The Champs: Spotify 1994 → 1958
 - Rock Your Baby — George McCrae: Spotify 2010 → 1974
 - Ma quale idea — Pino D'Angiò: Spotify 2016 → 1980
 - Son Ilusiones — Los Chichos: Spotify 2012 → 1977
@@ -62,33 +66,31 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - Las Chicas Son Guerreras — COZ: Spotify 2013 → 1980
 - Abre la puerta — Triana: Spotify 2008 → 1975
 - Un rayo de sol — Los Diablos: Spotify 2002 → 1970
-- Return to Sender — Elvis Presley: Spotify 2002 → 1970
+- Try Me — James Brown: Spotify 1991 → 1959
 - No me hables — Juan Pardo: Spotify 2012 → 1980
 - No Puedo Enamorarme de Ti — Antonio Flores: Spotify 2013 → 1981
 - Fumando Espero — Sara Montiel: Spotify 2001 → 1969
 - América, América — Nino Bravo: Spotify 2005 → 1973
 - All You Need Is Love — The Beatles: Spotify 1999 → 1967
+- The Unforgiven — Metallica: Spotify 2021 → 1990
 - Mediterraneo — Los Rebeldes: Spotify 2019 → 1988
 - Estando contigo — Conchita Bautista: Spotify 1992 → 1961
 - Born To Be Wild — Steppenwolf: Spotify 1999 → 1968
 - Bajo la Luz de la Luna — Los Rebeldes: Spotify 2019 → 1988
-- The Unforgiven — Metallica: Spotify 2021 → 1991
 - Last Night a D.J. Saved My Life — Indeep: Spotify 2012 → 1982
 - El Rock De Una Noche De Verano — Miguel Ríos: Spotify 2013 → 1983
 - Borriquito — Peret: Spotify 2001 → 1971
+- Saturday Night — Whigfield: Spotify 2022 → 1993
 - Little Bitty Pretty One — Thurston Harris, The Sharps: Spotify 1986 → 1957
 - It's a Heartache — Bonnie Tyler: Spotify 2006 → 1977
 - Caramelos — Los Amaya: Spotify 2000 → 1971
 - Barcelona — Freddie Mercury, Montserrat Caballé: Spotify 2016 → 1987
 - Tú, solo tú — Bertin Osborne: Spotify 2011 → 1983
 - Tu Nombre Me Sabe a Yerba — Joan Manuel Serrat: Spotify 1997 → 1969
-- Try Me — James Brown: Spotify 1991 → 1963
-- Saturday Night — Whigfield: Spotify 2022 → 1994
 - Ritmo de la Noche — The Sacados: Spotify 2018 → 1990
 - Matador — Los Fabulosos Cadillacs: Spotify 2021 → 1993
 - Little Green Bag — George Baker Selection: Spotify 1997 → 1969
 - El Puente — Los Mismos: Spotify 1996 → 1968
-- El Porompompero — Manolo Escobar: Spotify 2007 → 1979
 - El Cristo de Palacagüina — Elsa Baeza: Spotify 2003 → 1975
 - Cantares — Miguel Ríos: Spotify 2003 → 1975
 - Canta y Sé Feliz — Peret: Spotify 2001 → 1973
@@ -149,7 +151,6 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - Yes Sir, I Can Boogie — Baccara: Spotify 1998 → 1977
 - These Boots Are Made for Walkin' — Nancy Sinatra: Spotify 1987 → 1966
 - The Power Of Love — Huey Lewis & The News: Spotify 2006 → 1985
-- Tequila — The Champs: Spotify 1994 → 1973
 - Soy un Truhán, Soy un Señor — Julio Iglesias: Spotify 1998 → 1977
 - Mi Gato — Rosario: Spotify 2013 → 1992
 - Eres Tú — Mocedades: Spotify 1994 → 1973
@@ -209,12 +210,14 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - Tengo Un Trato — Mala Rodríguez: Spotify 2015 → 2000
 - Santa Lucia — Miguel Ríos: Spotify 1995 → 1980
 - Marionetas En La Cuerda — Sandie Shaw: Spotify 2019 → 2004
+- I Will Survive — Gloria Gaynor: Spotify 1993 → 1978
 - I Just Called To Say I Love You — Stevie Wonder: Spotify 1999 → 1984
 - Acalorado — Los Diablos: Spotify 2005 → 1990
+- Walk Like an Egyptian — The Bangles: Spotify 2004 → 1990
 - María la portuguesa — Carlos Cano: Spotify 2001 → 1987
+- It's Raining Men — The Weather Girls: Spotify 1996 → 1982
 - Dame Veneno — Los Chunguitos: Spotify 1991 → 1977
 - Careless Whisper — George Michael: Spotify 1998 → 1984
-- Walk Like an Egyptian — The Bangles: Spotify 2004 → 1991
 - Vacaciones De Verano — Formula V: Spotify 1985 → 1972
 - Supersexy Girl — Fundacion Tony Manero: Spotify 2013 → 2000
 - Orinoco Flow — Enya: Spotify 2001 → 1988
@@ -229,13 +232,12 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - Lullaby — The Cure: Spotify 2001 → 1989
 - Lucille — Little Richard: Spotify 1969 → 1957
 - Love Is in the Air — John Paul Young: Spotify 1989 → 1977
-- It's Raining Men — The Weather Girls: Spotify 1996 → 1984
 - Eva Maria — Formula V: Spotify 1985 → 1973
-- Dile — Luis Aguile: Spotify 2008 → 1996
 - With Or Without You — U2: Spotify 1998 → 1987
 - We No Speak Americano — Yolanda Be Cool, DCup: Spotify 2020 → 2009
 - The Lazy Song — Bruno Mars: Spotify 2021 → 2010
 - Me Quedo Contigo — Los Chunguitos: Spotify 1991 → 1980
+- Mannish Boy — Muddy Waters: Spotify 1977 → 1966
 - Limbo — Daddy Yankee: Spotify 2023 → 2012
 - Iberia sumergida — Heroes Del Silencio: Spotify 2006 → 1995
 - Faith — George Michael: Spotify 1998 → 1987
@@ -265,10 +267,11 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - Virtual Insanity — Jamiroquai: Spotify 2005 → 1996
 - Sweet Dreams (Are Made of This) — Eurythmics, Annie Lennox, Dave Stewart: Spotify 1991 → 1982
 - Sarandonga — Lolita: Spotify 2010 → 2001
+- Personal Jesus — Depeche Mode: Spotify 1998 → 1989
 - Mueve tus caderas — Burning: Spotify 1988 → 1979
-- Mannish Boy — Muddy Waters: Spotify 1977 → 1968
 - La Bomba — King Africa: Spotify 2009 → 2000
 - Don't Worry Be Happy — Bobby McFerrin: Spotify 1997 → 1988
+- Diana — Paul Anka: Spotify 1966 → 1957
 - Corazón Contento — Marisol: Spotify 1977 → 1968
 - Caramba, carambita — Los Marismeños: Spotify 2011 → 2002
 - Baila el Chiki Chiki — Rodolfo Chikilicuatre, Tata Golosa: Spotify 2017 → 2008
@@ -277,11 +280,9 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - Si No Te Hubieras Ido — Tamara: Spotify 2019 → 2011
 - Se Va El Caimán — Billo's Caracas Boys, Los Melódicos: Spotify 2003 → 1995
 - Rise Up — Yves Larock: Spotify 2015 → 2007
-- Personal Jesus — Depeche Mode: Spotify 1998 → 1990
 - Enola Gay — Orchestral Manoeuvres In The Dark: Spotify 1988 → 1980
 - Enjoy the Silence — Depeche Mode: Spotify 1998 → 1990
 - Don't Speak — No Doubt: Spotify 2003 → 1995
-- Diana — Paul Anka: Spotify 1966 → 1958
 - Crash — The Primitives: Spotify 1996 → 1988
 - Autosuficiencia — Paralisis Permanente: Spotify 1990 → 1982
 - ¿Y Tú de Quién Eres? — No Me Pises Que Llevo Chanclas: Spotify 1996 → 1989
@@ -292,6 +293,7 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - La calle del olvido — Los Secretos: Spotify 1996 → 1989
 - La Ventanita — Sergio Vargas: Spotify 1999 → 1992
 - Here Comes the Hotstepper — iNi Kamoze: Spotify 2001 → 1994
+- Eternal Flame — The Bangles, Susanna Hoffs: Spotify 2004 → 1997
 - Bolillón — No Me Pises Que Llevo Chanclas: Spotify 1996 → 1989
 - Blurred Lines — Robin Thicke, J Balvin, Pharrell Williams: Spotify 2020 → 2013
 - Beautiful Girls — Sean Kingston: Spotify 2007 → 2000
@@ -310,7 +312,6 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - Moves Like Jagger — Maroon 5, Christina Aguilera: Spotify 2015 → 2010
 - Janie's Got A Gun — Aerosmith: Spotify 1994 → 1989
 - Help, áyudame — Tony Ronald: Spotify 2001 → 1996
-- Eternal Flame — The Bangles, Susanna Hoffs: Spotify 2004 → 1999
 - Djobi, Djoba — Gipsy Kings: Spotify 1987 → 1982
 - DUELE EL CORAZON — Enrique Iglesias, Wisin: Spotify 2021 → 2016
 - Bimbó 92 — Georgie Dann: Spotify 2000 → 1995
@@ -347,7 +348,6 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - Loser — Beck: Spotify 1994 → 1991
 - Llamando a la tierra — M-Clan: Spotify 1999 → 1996
 - I'm Yours — Jason Mraz: Spotify 2008 → 2005
-- I Will Survive — Gloria Gaynor: Spotify 1993 → 1990
 - Good as Hell — Lizzo: Spotify 2019 → 2016
 - El Caballo De Troya — Tierra Santa: Spotify 2003 → 2000
 - Cuando Salga La Luna — Los Puntos: Spotify 1976 → 1973
@@ -397,6 +397,7 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - El Secreto de las Tortugas — Maldita Nerea: Spotify 2009 → 2007
 - El Perdón — Nicky Jam, Enrique Iglesias: Spotify 2017 → 2015
 - Dónde Estabas Tú — Vega, Ivan Ferreiro: Spotify 2020 → 2018
+- Dreams — The Cranberries: Spotify 1993 → 1991
 - Destination Calabria — Alex Gaudino, Crystal Waters: Spotify 2007 → 2005
 - Despacito — Luis Fonsi, Daddy Yankee: Spotify 2019 → 2017
 - Desde cuando — Alejandro Sanz: Spotify 2011 → 2009
@@ -577,7 +578,6 @@ Canciones: 2358 · revisadas: 2358 · año cambiado: 654
 - El Baile del Gorila — Melody: Spotify 2001 → 2000
 - Déjame — Los Secretos: Spotify 1981 → 1980
 - Duele El Amor — Aleks Syntek, Ana Torroja: Spotify 2004 → 2003
-- Dreams — The Cranberries: Spotify 1993 → 1992
 - Don't Stop The Music — Rihanna: Spotify 2008 → 2007
 - Don't Start Now — Dua Lipa: Spotify 2020 → 2019
 - Don't Know Why — Norah Jones: Spotify 2002 → 2001
