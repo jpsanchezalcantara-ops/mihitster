@@ -127,6 +127,8 @@ const SCOPES = 'user-modify-playback-state user-read-playback-state user-read-cu
 const REDIRECT = location.origin + location.pathname;
 const DB_URLS = ['gameset_database.json', 'https://hitster.jumboplay.com/hitster-assets/gameset_database.json'];
 let triedAuto = false;
+const DEFAULT_CLIENT = 'a7ac2655f8834edb974a7136c1856f3f';
+try { if (!localStorage.getItem('mh_client')) localStorage.setItem('mh_client', JSON.stringify(DEFAULT_CLIENT)); } catch {}
 
 /* ---------- almacenamiento ---------- */
 const ls = {
