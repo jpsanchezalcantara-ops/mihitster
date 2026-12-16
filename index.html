@@ -429,6 +429,29 @@ function showCard() {
   $('dInfo').textContent = set.n + ' · carta ' + used + ' de ' + Object.keys(set.c).length;
 }
 $('bDraw').onclick = () => { newCard(); window.scrollTo(0, 0); };
+const norm = x => x.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, ' ').trim();
+const cleanTitle = n => n.replace(/\s*[-–]\s*.*\b(remaster(ed)?|remasterizad[oa]|single|radio|edit|version|versión|mono|stereo|live|en directo|bonus|mix|remix|from|feat|with)\b.*$/i, '').replace(/\s*[\(\[][^)\]]*(remaster|version|versión|edit|mix|feat|with|live|directo|mono|stereo|single|from)[^)\]]*[\)\]]/ig, '').trim();
+let mbLast = 0;
+async function mb(path) {
+  for (let i = 0; i < 3; i++) {
+    const w = mbLast + 1100 - Date.now(); if (w > 0) await new Promise(r => setTimeout(r, w));
+    mbLast = Date.now();
+    try { const r = await fetch('https://musicbrainz.org/ws/2/' + path); if (r.ok) return r.json(); if (r.status !== 503) return null; } catch { return null; }
+    await new Promise(r => setTimeout(r, 1500));
+  }
+  return null;
+}
+async function originalYear(title, artist) {
+  const t = cleanTitle(title).replace(/"/g, ''), a = artist.replace(/"/g, ''), nt = norm(t), na = norm(a);
+  const artOk = ac => (ac || []).some(c => { const n = norm(c.name); return n && (n.includes(na) || na.includes(n)); });
+  const ys = [];
+  const j = await mb('recording/?fmt=json&limit=100&query=' + encodeURIComponent('recording:"' + t + '" AND artist:"' + a + '"'));
+  for (const x of (j && j.recordings) || []) if (x['first-release-date'] && norm(x.title) === nt && artOk(x['artist-credit']) && !/karaoke|instrumental|cover|tribute/i.test(x.disambiguation || '')) ys.push(+x['first-release-date'].slice(0, 4));
+  const g = await mb('release-group/?fmt=json&limit=50&query=' + encodeURIComponent('releasegroup:"' + t + '" AND artist:"' + a + '"'));
+  for (const x of (g && g['release-groups']) || []) if (x['first-release-date'] && norm(x.title) === nt && artOk(x['artist-credit'])) ys.push(+x['first-release-date'].slice(0, 4));
+  const v = ys.filter(y => y > 1900);
+  return v.length ? Math.min(...v) : null;
+}
 $('bAnswer').onclick = async () => {
   if (!ls.get('tok')) { showMsg('Para ver la respuesta, este móvil tiene que iniciar sesión con Spotify (Ajustes → Escáner → Iniciar sesión).'); return; }
   let t = null;
@@ -436,9 +459,15 @@ $('bAnswer').onclick = async () => {
   if (!t || !t.name) { try { const s = await api('/me/player'); if (s && s.item && s.item.id === card.id) t = s.item; } catch {} }
   if (!t) { showMsg('No pude leer la respuesta de Spotify. Escanea la carta primero y vuelve a probar.'); return; }
   showMsg('');
-  $('dY').textContent = ((t.album && t.album.release_date) || '').slice(0, 4) || '¿?';
-  $('dT').textContent = t.name; $('dA').textContent = (t.artists || []).map(a => a.name).join(', ');
+  const sy = parseInt(((t.album && t.album.release_date) || '').slice(0, 4), 10) || 0;
+  $('dY').textContent = '…';
+  $('dT').textContent = cleanTitle(t.name) || t.name; $('dA').textContent = (t.artists || []).map(a => a.name).join(', ');
   $('dBack').classList.remove('hidden');
+  const forId = card.id;
+  const oy = t.artists && t.artists[0] ? await originalYear(t.name, t.artists[0].name) : null;
+  if (card.id !== forId) return;
+  const y = oy && sy ? Math.min(oy, sy) : (oy || sy);
+  $('dY').textContent = y || '¿?';
 };
 $('bShuffle').onclick = () => { const u = ls.get('deckUsed', {}); delete u[ls.get('set')]; ls.set('deckUsed', u); newCard(); };
 $('bMode').onclick = () => { ls.set('mode', deckMode() ? 'scan' : 'deck'); showMsg(''); view = ''; render(); };
