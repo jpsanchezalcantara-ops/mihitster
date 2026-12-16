@@ -235,7 +235,8 @@ function fillSets() {
   for (const [sku, v] of entries) { const o = document.createElement('option'); o.value = sku; o.textContent = v.n + ' — ' + v.l + ' (' + Object.keys(v.c).length + ' cartas)'; s.append(o); }
   let def = ls.get('set');
   if (!def || !DB.sets[def]) {
-    const es = entries.find(([, v]) => /spain|españa|espana|spanish|español/i.test(v.l) && /original/i.test(v.n)) || entries.find(([, v]) => /spain|españa|espana|spanish|español/i.test(v.l));
+    const isEs = v => /spain|españa|espana|spanish|español/i.test(v.l);
+    const es = entries.find(([, v]) => isEs(v) && /^\s*hitster\s+original\s*$/i.test(v.n)) || entries.find(([, v]) => isEs(v) && /original/i.test(v.n)) || entries.find(([, v]) => isEs(v));
     def = es ? es[0] : entries[0][0];
     ls.set('set', def);
   }
