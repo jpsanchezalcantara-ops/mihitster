@@ -1,0 +1,663 @@
+# Revisión de años
+
+Canciones: 2358 · revisadas: 2358 · año cambiado: 654
+
+## Cambian más de 10 años (revisar)
+
+- Rigoletto: "La Donna E' Mobile" — Enrico Caruso: Spotify 2011 → 1903
+- Guajira Guantanamera — Joseito Fernández: Spotify 2012 → 1940
+- As Time Goes By — Dooley Wilson: Spotify 2012 → 1943
+- Rags to Riches — Tony Bennett: Spotify 2012 → 1953
+- Aquellos Ojos Verdes — Nat King Cole: Spotify 2012 → 1959
+- ABC — The Jackson 5: Spotify 2022 → 1970
+- Tengo una Debilidad — Antonio Machín: Spotify 2012 → 1961
+- Gloria — Them, Van Morrison: Spotify 2015 → 1964
+- Tubular Bells — Mike Oldfield: Spotify 2023 → 1973
+- Nel Blu Dipinto Di Blu — Domenico Modugno: Spotify 2008 → 1958
+- Gimme Some Lovin' — The Spencer Davis Group: Spotify 2015 → 1966
+- Piel Canela — Los Panchos: Spotify 2012 → 1964
+- Lola — Los Brincos: Spotify 2015 → 1967
+- Una Lagrima — Peret: Spotify 2015 → 1968
+- En el Amor Todo Es Empezar (A far l'amore comincia tu) — Raffaella Carrà: Spotify 2022 → 1976
+- Mi Barba Tiene Tres Pelos — MILIKI, GABY, Fofo: Spotify 2016 → 1971
+- Chica Ye ye — Conchita Velasco: Spotify 2009 → 1965
+- Stayin Alive — Bee Gees: Spotify 2020 → 1977
+- Night Fever — Bee Gees: Spotify 2020 → 1977
+- Limbo Rock — Chubby Checker: Spotify 2005 → 1962
+- Soledad — Emilio José: Spotify 2015 → 1973
+- Piece of My Heart — Erma Franklin: Spotify 2009 → 1967
+- La Felicidad — Palito Ortega: Spotify 2009 → 1967
+- Tu Vuo Fà L'Americano — Renato Carosone: Spotify 1995 → 1954
+- Hard to Say I'm Sorry — Chicago: Spotify 2023 → 1982
+- Good Vibrations — The Beach Boys: Spotify 2011 → 1970
+- Entre Dos Aguas — Paco de Lucía: Spotify 2014 → 1973
+- Soy rebelde — Jeanette: Spotify 2011 → 1971
+- Señora azul — Canovas, Rodrigo, Adolfo Y Guzman: Spotify 2014 → 1974
+- September — Earth, Wind & Fire: Spotify 2018 → 1978
+- Physical — Olivia Newton-John: Spotify 2021 → 1981
+- Congratulations — Cliff Richard: Spotify 2008 → 1968
+- Un Ramito de Violetas — Cecilia: Spotify 2013 → 1974
+- Son of My Father — Chicory Tip: Spotify 2011 → 1972
+- Mamy blue — Pop Tops: Spotify 2009 → 1971
+- Hey Jude — The Beatles: Spotify 2006 → 1968
+- Another One Bites The Dust — Queen: Spotify 2018 → 1980
+- Porque te vas — Jeanette: Spotify 2011 → 1974
+- Las flechas del amor — Karina: Spotify 2007 → 1970
+- I Feel Love — Donna Summer: Spotify 2014 → 1977
+- El Jardín Prohibido — Sandro Giacobbe: Spotify 2016 → 1979
+- Rock Your Baby — George McCrae: Spotify 2010 → 1974
+- Ma quale idea — Pino D'Angiò: Spotify 2016 → 1980
+- Son Ilusiones — Los Chichos: Spotify 2012 → 1977
+- Caliente, caliente — Raffaella Carrà: Spotify 2016 → 1981
+- Aire — Pedro Marin: Spotify 2015 → 1980
+- Vamos a la Playa — Righeira: Spotify 2017 → 1983
+- Living On My Own — Freddie Mercury, Serge Ramaekers, Carl Ward, Colin Peter: Spotify 2019 → 1985
+- Knock on Wood — Amii Stewart: Spotify 2012 → 1978
+- I Fought the Law — The Clash: Spotify 2013 → 1979
+- Amor, Amor — Lolita: Spotify 2013 → 1979
+- A Little Less Conversation — Elvis Presley, Junkie XL: Spotify 2002 → 1968
+- You Should Be Dancing — Bee Gees: Spotify 2009 → 1976
+- Space Oddity — David Bowie: Spotify 2002 → 1969
+- Que Se Mueran los Feos — Los Sirex: Spotify 1998 → 1965
+- Las Chicas Son Guerreras — COZ: Spotify 2013 → 1980
+- Abre la puerta — Triana: Spotify 2008 → 1975
+- Un rayo de sol — Los Diablos: Spotify 2002 → 1970
+- Return to Sender — Elvis Presley: Spotify 2002 → 1970
+- No me hables — Juan Pardo: Spotify 2012 → 1980
+- No Puedo Enamorarme de Ti — Antonio Flores: Spotify 2013 → 1981
+- Fumando Espero — Sara Montiel: Spotify 2001 → 1969
+- América, América — Nino Bravo: Spotify 2005 → 1973
+- All You Need Is Love — The Beatles: Spotify 1999 → 1967
+- Mediterraneo — Los Rebeldes: Spotify 2019 → 1988
+- Estando contigo — Conchita Bautista: Spotify 1992 → 1961
+- Born To Be Wild — Steppenwolf: Spotify 1999 → 1968
+- Bajo la Luz de la Luna — Los Rebeldes: Spotify 2019 → 1988
+- The Unforgiven — Metallica: Spotify 2021 → 1991
+- Last Night a D.J. Saved My Life — Indeep: Spotify 2012 → 1982
+- El Rock De Una Noche De Verano — Miguel Ríos: Spotify 2013 → 1983
+- Borriquito — Peret: Spotify 2001 → 1971
+- Little Bitty Pretty One — Thurston Harris, The Sharps: Spotify 1986 → 1957
+- It's a Heartache — Bonnie Tyler: Spotify 2006 → 1977
+- Caramelos — Los Amaya: Spotify 2000 → 1971
+- Barcelona — Freddie Mercury, Montserrat Caballé: Spotify 2016 → 1987
+- Tú, solo tú — Bertin Osborne: Spotify 2011 → 1983
+- Tu Nombre Me Sabe a Yerba — Joan Manuel Serrat: Spotify 1997 → 1969
+- Try Me — James Brown: Spotify 1991 → 1963
+- Saturday Night — Whigfield: Spotify 2022 → 1994
+- Ritmo de la Noche — The Sacados: Spotify 2018 → 1990
+- Matador — Los Fabulosos Cadillacs: Spotify 2021 → 1993
+- Little Green Bag — George Baker Selection: Spotify 1997 → 1969
+- El Puente — Los Mismos: Spotify 1996 → 1968
+- El Porompompero — Manolo Escobar: Spotify 2007 → 1979
+- El Cristo de Palacagüina — Elsa Baeza: Spotify 2003 → 1975
+- Cantares — Miguel Ríos: Spotify 2003 → 1975
+- Canta y Sé Feliz — Peret: Spotify 2001 → 1973
+- Stupid Girl — Garbage: Spotify 2022 → 1995
+- Quince años tiene mi amor — Duo Dinamico: Spotify 1987 → 1960
+- Que Fue del Siglo XX — 091: Spotify 2016 → 1989
+- Pena penita pena — Lola Flores: Spotify 1991 → 1964
+- Me Gustas Mucho — Rocío Dúrcal: Spotify 2005 → 1978
+- Mammy Blue — Pop Tops: Spotify 1999 → 1972
+- Live Is Life — Opus: Spotify 2011 → 1984
+- Judas el Miserable — La Frontera: Spotify 2013 → 1986
+- Una Paloma Blanca — George Baker, George Baker Selection: Spotify 2001 → 1975
+- Thriller — Michael Jackson: Spotify 2008 → 1982
+- Quisiera ser — Duo Dinamico: Spotify 1987 → 1961
+- Pavo Real — José Luis Rodríguez: Spotify 2007 → 1981
+- Moonlight Shadow — Mike Oldfield: Spotify 2009 → 1983
+- La Abuela — Wilfred y La Ganga: Spotify 2016 → 1990
+- Enséñame a Cantar — Micky: Spotify 2003 → 1977
+- Dolce Vita — Ryan Paris: Spotify 2009 → 1983
+- Cadillac solitario — Loquillo: Spotify 2009 → 1983
+- Billie Jean — Michael Jackson: Spotify 2008 → 1982
+- ¡Hola, Mi Amor! — Junco: Spotify 2014 → 1989
+- Voy a acabar borracho — Platero Y Tu: Spotify 2016 → 1991
+- Simply Irresistible — Robert Palmer: Spotify 2013 → 1988
+- Sera Porque Te Amo — Ricchi E Poveri: Spotify 2010 → 1985
+- Se fué — Laura Pausini: Spotify 2019 → 1994
+- Never Ending Story — Limahl: Spotify 2009 → 1984
+- Material Girl — Madonna: Spotify 2009 → 1984
+- Man in the Mirror — Michael Jackson: Spotify 2012 → 1987
+- La chispa adecuada — Heroes Del Silencio: Spotify 2020 → 1995
+- Rock and Roll Star — Loquillo: Spotify 2005 → 1981
+- Pasaba por Aqui — Luis Eduardo Aute: Spotify 2004 → 1980
+- I Think I'm Paranoid — Garbage: Spotify 2022 → 1998
+- I Can Help — Billy Swan: Spotify 1998 → 1974
+- Happy World — Blue 4 U: Spotify 2022 → 1998
+- Dónde Están Tus Ojos Negros — Santabarbara: Spotify 2000 → 1976
+- Blue Velvet — Bobby Vinton: Spotify 1987 → 1963
+- Saca el guisky cheli — Desmadre 75: Spotify 1998 → 1975
+- Fin de semana — Los Diablos: Spotify 2013 → 1990
+- Fiesta — Raffaella Carrà: Spotify 1999 → 1976
+- Cumpleaños Feliz — Parchis: Spotify 2005 → 1982
+- Caperucita feroz — Orquesta Mondragon: Spotify 2003 → 1980
+- Asi Me Gusta a Mi — Chimo Bayo: Spotify 2014 → 1991
+- Ni Más Ni Menos — Los Chichos: Spotify 1996 → 1974
+- Márchate Ya — Miguel Bosé: Spotify 2010 → 1988
+- Mi carro — Manolo Escobar: Spotify 1991 → 1969
+- Mi calle — Lone Star: Spotify 1990 → 1968
+- Me Estoy Volviendo Loco — Azul Y Negro: Spotify 2005 → 1983
+- Horny — Hot 'N' Juicy, Mousse T.: Spotify 2019 → 1997
+- Gimme Hope Jo'anna — Eddy Grant: Spotify 2010 → 1988
+- Everybody's Free (To Feel Good) — Rozalla: Spotify 2013 → 1991
+- El Muerto Vivo — Peret: Spotify 1989 → 1967
+- Desátame — Monica Naranjo: Spotify 2019 → 1997
+- Crimson & Clover — Tommy James & The Shondells: Spotify 1989 → 1967
+- China Girl — David Bowie: Spotify 2005 → 1983
+- Camino Soria — Gabinete Caligari: Spotify 2009 → 1987
+- Ay Que Dolor — Los Chunguitos: Spotify 2000 → 1978
+- Yes Sir, I Can Boogie — Baccara: Spotify 1998 → 1977
+- These Boots Are Made for Walkin' — Nancy Sinatra: Spotify 1987 → 1966
+- The Power Of Love — Huey Lewis & The News: Spotify 2006 → 1985
+- Tequila — The Champs: Spotify 1994 → 1973
+- Soy un Truhán, Soy un Señor — Julio Iglesias: Spotify 1998 → 1977
+- Mi Gato — Rosario: Spotify 2013 → 1992
+- Eres Tú — Mocedades: Spotify 1994 → 1973
+- Como una Ola — Rocío Jurado: Spotify 1999 → 1978
+- Como un burro amarrado en la puerta del baile — El Último De La Fila: Spotify 2014 → 1993
+- Ca Plane Pour Moi — Plastic Bertrand: Spotify 1998 → 1977
+- Thunder Road — Bruce Springsteen: Spotify 1995 → 1975
+- Se Me Enamora el Alma — Isabel Pantoja: Spotify 2009 → 1989
+- Qué Será — José Feliciano: Spotify 1991 → 1971
+- Qué Hace una Chica Como Tú en un Sitio Como Este — Burning: Spotify 1999 → 1979
+- Pisando fuerte — Alejandro Sanz: Spotify 2011 → 1991
+- Para Que No Me Olvides — Lorenzo Santamaría: Spotify 1995 → 1975
+- Clara — Joan Baptista Humet: Spotify 2001 → 1981
+- Boulevard of Broken Dreams — Green Day: Spotify 2024 → 2004
+- Atomic — Sleeper, Rapino Brothers: Spotify 2016 → 1996
+- Abusadora — Wilfrido Vargas: Spotify 2000 → 1980
+- Tres Veces Guapa — Jorge Sepúlveda: Spotify 2015 → 1996
+- Todo tiene su fin — Módulos: Spotify 1988 → 1969
+- Sobreviviré — Monica Naranjo: Spotify 2019 → 2000
+- Si te acuerdas de mí — Los Mitos: Spotify 2015 → 1996
+- Poquito A Poco — El Arrebato, Camela: Spotify 2020 → 2001
+- Call Me — Blondie: Spotify 1999 → 1980
+- Borriquito — Peret: Spotify 1990 → 1971
+- Adiós papá — Los Ronaldos: Spotify 2007 → 1988
+- Uptown Girl — Billy Joel: Spotify 2001 → 1983
+- Sweat (A La La La La Long) — Inner Circle: Spotify 2010 → 1992
+- Mescalina — Los Rebeldes, Carlos Jarque: Spotify 2003 → 1985
+- La Vida Es Un Carnaval — Celia Cruz: Spotify 2016 → 1998
+- La Chica Del Bikini Azul — Luis Miguel: Spotify 2002 → 1984
+- I'm Every Woman — Chaka Khan: Spotify 1996 → 1978
+- Goodbye Sam Hello Samantha — Cliff Richard: Spotify 1989 → 1971
+- Echame A Mi La Culpa — Albert Hammond: Spotify 1994 → 1976
+- Asi Me Gusta a Mi — Chimo Bayo: Spotify 2009 → 1991
+- We've Got It Goin' On — Backstreet Boys: Spotify 2012 → 1995
+- Tombola — Marisol: Spotify 2013 → 1996
+- Speak Softly Love — Andy Williams: Spotify 1989 → 1972
+- Ride on Time — Black Box: Spotify 2006 → 1989
+- Point of View — DB Boulevard: Spotify 2018 → 2001
+- No Controles — Ole Ole: Spotify 2000 → 1983
+- Mi Querida España — Cecilia: Spotify 1992 → 1975
+- Los Rockeros Van al Infierno — Barón Rojo: Spotify 1999 → 1982
+- La Gata Bajo la Lluvia — Rocío Dúrcal: Spotify 1998 → 1981
+- It's My Life — Bon Jovi: Spotify 2010 → 1993
+- Fairground — Simply Red: Spotify 2012 → 1995
+- Dale Don Dale — Don Omar: Spotify 2020 → 2003
+- Cannabis — Ska-P: Spotify 2013 → 1996
+- (I've Had) The Time of My Life — Bill Medley, Jennifer Warnes: Spotify 2004 → 1987
+- Sugar Baby Love — The Rubettes: Spotify 1990 → 1974
+- Sarà perché ti amo — Ricchi E Poveri: Spotify 1997 → 1981
+- Samba Megamix — Two Man Sound: Spotify 2006 → 1990
+- Me Colé en una Fiesta — Mecano: Spotify 1998 → 1982
+- Maneras de Vivir — Leño: Spotify 1997 → 1981
+- Everybody Everybody — Black Box: Spotify 2006 → 1990
+- Cuéntame — Formula V: Spotify 1985 → 1969
+- Corazón de neón — Orquesta Mondragon: Spotify 2003 → 1987
+- Woman To Woman — Joe Cocker: Spotify 1987 → 1972
+- Tengo Un Trato — Mala Rodríguez: Spotify 2015 → 2000
+- Santa Lucia — Miguel Ríos: Spotify 1995 → 1980
+- Marionetas En La Cuerda — Sandie Shaw: Spotify 2019 → 2004
+- I Just Called To Say I Love You — Stevie Wonder: Spotify 1999 → 1984
+- Acalorado — Los Diablos: Spotify 2005 → 1990
+- María la portuguesa — Carlos Cano: Spotify 2001 → 1987
+- Dame Veneno — Los Chunguitos: Spotify 1991 → 1977
+- Careless Whisper — George Michael: Spotify 1998 → 1984
+- Walk Like an Egyptian — The Bangles: Spotify 2004 → 1991
+- Vacaciones De Verano — Formula V: Spotify 1985 → 1972
+- Supersexy Girl — Fundacion Tony Manero: Spotify 2013 → 2000
+- Orinoco Flow — Enya: Spotify 2001 → 1988
+- Locomia — Loco Mía: Spotify 2016 → 2003
+- Groenlandia — Zombies: Spotify 1993 → 1980
+- Bohemian Like You — The Dandy Warhols: Spotify 2013 → 2000
+- Una Dos Y Tres — Patxi Andion: Spotify 1985 → 1973
+- Toda — Malú: Spotify 2013 → 2001
+- Quererte a Ti — Angela Carrasco: Spotify 1991 → 1979
+- Pass The Dutchie — Musical Youth: Spotify 1994 → 1982
+- Me Lo Dijo Pérez — Los 3 Sudamericanos: Spotify 2000 → 1988
+- Lullaby — The Cure: Spotify 2001 → 1989
+- Lucille — Little Richard: Spotify 1969 → 1957
+- Love Is in the Air — John Paul Young: Spotify 1989 → 1977
+- It's Raining Men — The Weather Girls: Spotify 1996 → 1984
+- Eva Maria — Formula V: Spotify 1985 → 1973
+- Dile — Luis Aguile: Spotify 2008 → 1996
+- With Or Without You — U2: Spotify 1998 → 1987
+- We No Speak Americano — Yolanda Be Cool, DCup: Spotify 2020 → 2009
+- The Lazy Song — Bruno Mars: Spotify 2021 → 2010
+- Me Quedo Contigo — Los Chunguitos: Spotify 1991 → 1980
+- Limbo — Daddy Yankee: Spotify 2023 → 2012
+- Iberia sumergida — Heroes Del Silencio: Spotify 2006 → 1995
+- Faith — George Michael: Spotify 1998 → 1987
+- Bailando por Ahi — Juan Magán: Spotify 2012 → 2001
+- Always on My Mind — Pet Shop Boys: Spotify 1998 → 1987
+- 7 Seconds — Youssou N'Dour, Neneh Cherry: Spotify 2004 → 1993
+
+## Resto de cambios
+
+- You've Really Got A Hold On Me — Smokey Robinson & The Miracles: Spotify 1990 → 1980
+- Vivo cantando — Salomé: Spotify 2003 → 1993
+- Vivo cantando — Salomé: Spotify 2003 → 1993
+- The Underdog — Spoon: Spotify 2017 → 2007
+- Suavemente — Elvis Crespo: Spotify 2008 → 1998
+- Smooth Operator — Sade: Spotify 1994 → 1984
+- Sadeness — Enigma: Spotify 2001 → 1991
+- Runaway — Bon Jovi: Spotify 1994 → 1984
+- Que Nadie — Manuel Carrasco, Malú: Spotify 2019 → 2009
+- My Heart Goes Boom (La Di Da Da) — French Affair: Spotify 2010 → 2000
+- Hello — Adele: Spotify 2015 → 2005
+- Gonna Make You Sweat (Everybody Dance Now) — C & C Music Factory, Freedom Williams: Spotify 2000 → 1990
+- Domino Dancing — Pet Shop Boys: Spotify 1998 → 1988
+- Bonito y Sabroso — Beny Moré: Spotify 2001 → 1991
+- Bienvenidos — Miguel Ríos: Spotify 1992 → 1982
+- Ay Que Gustito Pa' Mis Orejas — Raimundo Amador: Spotify 2005 → 1995
+- A bailar, a bailar — Cantores De Hispalis: Spotify 2001 → 1991
+- Virtual Insanity — Jamiroquai: Spotify 2005 → 1996
+- Sweet Dreams (Are Made of This) — Eurythmics, Annie Lennox, Dave Stewart: Spotify 1991 → 1982
+- Sarandonga — Lolita: Spotify 2010 → 2001
+- Mueve tus caderas — Burning: Spotify 1988 → 1979
+- Mannish Boy — Muddy Waters: Spotify 1977 → 1968
+- La Bomba — King Africa: Spotify 2009 → 2000
+- Don't Worry Be Happy — Bobby McFerrin: Spotify 1997 → 1988
+- Corazón Contento — Marisol: Spotify 1977 → 1968
+- Caramba, carambita — Los Marismeños: Spotify 2011 → 2002
+- Baila el Chiki Chiki — Rodolfo Chikilicuatre, Tata Golosa: Spotify 2017 → 2008
+- Where Are You Now — Lost Frequencies, Calum Scott: Spotify 2023 → 2015
+- Solo Si Es Contigo — Bombai, Bebe: Spotify 2025 → 2017
+- Si No Te Hubieras Ido — Tamara: Spotify 2019 → 2011
+- Se Va El Caimán — Billo's Caracas Boys, Los Melódicos: Spotify 2003 → 1995
+- Rise Up — Yves Larock: Spotify 2015 → 2007
+- Personal Jesus — Depeche Mode: Spotify 1998 → 1990
+- Enola Gay — Orchestral Manoeuvres In The Dark: Spotify 1988 → 1980
+- Enjoy the Silence — Depeche Mode: Spotify 1998 → 1990
+- Don't Speak — No Doubt: Spotify 2003 → 1995
+- Diana — Paul Anka: Spotify 1966 → 1958
+- Crash — The Primitives: Spotify 1996 → 1988
+- Autosuficiencia — Paralisis Permanente: Spotify 1990 → 1982
+- ¿Y Tú de Quién Eres? — No Me Pises Que Llevo Chanclas: Spotify 1996 → 1989
+- Ya No Quiero Tu Querer — José El Francés: Spotify 2000 → 1993
+- Swalla — Jason Derulo, Nicki Minaj, Ty Dolla $ign: Spotify 2024 → 2017
+- María Caipirinha — Carlinhos Brown, DJ Dero: Spotify 2011 → 2004
+- Levantando las manos — El Símbolo: Spotify 2005 → 1998
+- La calle del olvido — Los Secretos: Spotify 1996 → 1989
+- La Ventanita — Sergio Vargas: Spotify 1999 → 1992
+- Here Comes the Hotstepper — iNi Kamoze: Spotify 2001 → 1994
+- Bolillón — No Me Pises Que Llevo Chanclas: Spotify 1996 → 1989
+- Blurred Lines — Robin Thicke, J Balvin, Pharrell Williams: Spotify 2020 → 2013
+- Beautiful Girls — Sean Kingston: Spotify 2007 → 2000
+- Te Quiero, Te Quiero — Nino Bravo: Spotify 1976 → 1970
+- Mari Pili — Ejecutivos Agresivos: Spotify 1986 → 1980
+- Maquillaje — Mecano: Spotify 1988 → 1982
+- Love Generation — Bob Sinclar, Gary Pine: Spotify 2011 → 2005
+- La Barbacoa — Georgie Dann: Spotify 2000 → 1994
+- Karma Chameleon — Culture Club: Spotify 1989 → 1983
+- Girls & Boys — Blur: Spotify 2000 → 1994
+- El ritmo del garaje — Loquillo: Spotify 1989 → 1983
+- Vicio — Reincidentes: Spotify 1998 → 1993
+- My Immortal — Evanescence: Spotify 2003 → 1998
+- Mr. Saxobeat — Alexandra Stan: Spotify 2016 → 2011
+- Moving on Up — M People: Spotify 1998 → 1993
+- Moves Like Jagger — Maroon 5, Christina Aguilera: Spotify 2015 → 2010
+- Janie's Got A Gun — Aerosmith: Spotify 1994 → 1989
+- Help, áyudame — Tony Ronald: Spotify 2001 → 1996
+- Eternal Flame — The Bangles, Susanna Hoffs: Spotify 2004 → 1999
+- Djobi, Djoba — Gipsy Kings: Spotify 1987 → 1982
+- DUELE EL CORAZON — Enrique Iglesias, Wisin: Spotify 2021 → 2016
+- Bimbó 92 — Georgie Dann: Spotify 2000 → 1995
+- Valiente — Vetusta Morla: Spotify 2008 → 2004
+- Una noche sin ti — Burning: Spotify 1988 → 1984
+- Un Beso Y Una Flor — Nino Bravo: Spotify 1976 → 1972
+- Tommy-Gun — Royal Republic: Spotify 2014 → 2010
+- There Must Be an Angel — Eurythmics, Annie Lennox, Dave Stewart: Spotify 1991 → 1987
+- Te Pintaron Pajaritos — Yandar & Yostin: Spotify 2016 → 2012
+- See You Later, Alligator — Bill Haley & His Comets: Spotify 1959 → 1955
+- SUBEME LA RADIO — Enrique Iglesias, Descemer Bueno, Zion & Lennox: Spotify 2021 → 2017
+- Red Red Wine — UB40: Spotify 1987 → 1983
+- No Hay Tregua — Barricada: Spotify 1990 → 1986
+- Naces, creces, te jodes y mueres — Mama Ladilla: Spotify 1998 → 1994
+- María Isabel — Los Payos: Spotify 1973 → 1969
+- Libre — Nino Bravo: Spotify 1976 → 1972
+- Esto es un atraco — Burning: Spotify 1988 → 1984
+- Crazy In Love — Beyoncé, JAŸ-Z: Spotify 2003 → 1999
+- Bésame Mucho — Emilio Tuero: Spotify 2014 → 2010
+- Blue Moon — Billie Holiday: Spotify 1956 → 1952
+- Blue Monday — New Order: Spotify 1987 → 1983
+- Ayo Technology — Milow: Spotify 2012 → 2008
+- Are You That Somebody? — Aaliyah: Spotify 2002 → 1998
+- 1, 2, 3 — Sofía Reyes, Jason Derulo, De La Ghetto: Spotify 2022 → 2018
+- Voyage voyage — Desireless: Spotify 1989 → 1986
+- Unbelievable — EMF: Spotify 1991 → 1988
+- Sugar — System Of A Down: Spotify 1998 → 1995
+- Sopa de Caracol — Banda Blanca: Spotify 1993 → 1990
+- Song 2 — Blur: Spotify 2000 → 1997
+- Sin documentos — Los Rodriguez: Spotify 1996 → 1993
+- Rosas — La Oreja de Van Gogh: Spotify 2003 → 2000
+- Pray For Me — The Weeknd, Kendrick Lamar: Spotify 2021 → 2018
+- Podría Ser Peor — La Casa Azul: Spotify 2019 → 2016
+- Loser — Beck: Spotify 1994 → 1991
+- Llamando a la tierra — M-Clan: Spotify 1999 → 1996
+- I'm Yours — Jason Mraz: Spotify 2008 → 2005
+- I Will Survive — Gloria Gaynor: Spotify 1993 → 1990
+- Good as Hell — Lizzo: Spotify 2019 → 2016
+- El Caballo De Troya — Tierra Santa: Spotify 2003 → 2000
+- Cuando Salga La Luna — Los Puntos: Spotify 1976 → 1973
+- Black Holes (Solid Ground) — The Blue Stones: Spotify 2018 → 2015
+- Always On The Run — Lenny Kravitz: Spotify 1991 → 1988
+- Ain't Nobody (Loves Me Better) — felix jaehn, Jasmine Thompson: Spotify 2018 → 2015
+- A Un Paso De La Luna — Ana Mena, Rocco Hunt: Spotify 2023 → 2020
+- Échame La Culpa — Luis Fonsi, Demi Lovato: Spotify 2019 → 2017
+- abcdefu — GAYLE: Spotify 2023 → 2021
+- When I Was Your Man — Bruno Mars: Spotify 2012 → 2010
+- West End Girls — Pet Shop Boys: Spotify 1986 → 1984
+- Walking On Sunshine — Katrina & The Waves: Spotify 1985 → 1983
+- Vertigo — U2: Spotify 2004 → 2002
+- Veo veo — Teresa Rabal: Spotify 2000 → 1998
+- Venezia — Hombres G: Spotify 1985 → 1983
+- The Twist — Chubby Checker: Spotify 1962 → 1960
+- Sólo Se Vive una Vez — Azucar Moreno: Spotify 1997 → 1995
+- Sweet but Psycho — Ava Max: Spotify 2020 → 2018
+- Sun Is Up — INNA: Spotify 2011 → 2009
+- Smile — Nat King Cole: Spotify 1956 → 1954
+- Si No Te Quisiera — Juan Magán, Belinda, Lapiz Conciente: Spotify 2015 → 2013
+- Rockabye — Clean Bandit, Anne-Marie, Sean Paul: Spotify 2018 → 2016
+- Reality — Lost Frequencies, Janieck: Spotify 2016 → 2014
+- Quiero Decirte — Abraham Mateo, Ana Mena: Spotify 2024 → 2022
+- Potra Salvaje — Isabel Aaiún, Fernando Moreno: Spotify 2023 → 2021
+- Perfect Strangers — Jonas Blue, JP Cooper: Spotify 2018 → 2016
+- Perdóname — Camilo Sesto: Spotify 1982 → 1980
+- My Hero — Foo Fighters: Spotify 1997 → 1995
+- Mr. Jones — Counting Crows: Spotify 1993 → 1991
+- Miénteme — TINI, Maria Becerra: Spotify 2023 → 2021
+- Me haces tanto bien — Amistades Peligrosas: Spotify 1995 → 1993
+- Me Rehúso — Danny Ocean: Spotify 2019 → 2017
+- Mayores — Becky G, Bad Bunny: Spotify 2019 → 2017
+- Lush Life — Zara Larsson: Spotify 2017 → 2015
+- Lonely — Akon: Spotify 2005 → 2003
+- Locked out of Heaven — Bruno Mars: Spotify 2012 → 2010
+- Little Talks — Of Monsters and Men: Spotify 2012 → 2010
+- Kids — MGMT: Spotify 2007 → 2005
+- It Must Have Been Love — Roxette: Spotify 1990 → 1988
+- If You Tolerate This Your Children Will Be Next — Manic Street Preachers: Spotify 1998 → 1996
+- I Know You Want Me (Calle Ocho) — Pitbull: Spotify 2009 → 2007
+- Horror en el hipermercado — Alaska Y Los Pegamoides: Spotify 1982 → 1980
+- Holding Out for a Hero — Bonnie Tyler: Spotify 1986 → 1984
+- Here Comes Your Man — Pixies: Spotify 1989 → 1987
+- Europe's Living A Celebration — Rosa López: Spotify 2006 → 2004
+- El Sitio De Mi Recreo — Antonio Vega: Spotify 1994 → 1992
+- El Secreto de las Tortugas — Maldita Nerea: Spotify 2009 → 2007
+- El Perdón — Nicky Jam, Enrique Iglesias: Spotify 2017 → 2015
+- Dónde Estabas Tú — Vega, Ivan Ferreiro: Spotify 2020 → 2018
+- Destination Calabria — Alex Gaudino, Crystal Waters: Spotify 2007 → 2005
+- Despacito — Luis Fonsi, Daddy Yankee: Spotify 2019 → 2017
+- Desde cuando — Alejandro Sanz: Spotify 2011 → 2009
+- Cry for You — September: Spotify 2007 → 2005
+- Broken Strings — Nelly Furtado, James Morrison: Spotify 2010 → 2008
+- Better in Time — Leona Lewis: Spotify 2007 → 2005
+- Back on the Chain Gang — Pretenders: Spotify 1984 → 1982
+- Anduriña — Juan Y Junior: Spotify 1995 → 1993
+- All Star — Smash Mouth: Spotify 1999 → 1997
+- Acordes — Pecos: Spotify 1980 → 1978
+- A Thousand Miles — Vanessa Carlton: Spotify 2002 → 2000
+- A Partir De Hoy — David Bisbal, Sebastian Yatra: Spotify 2020 → 2018
+- 5 Sentidos — Dvicio, Taburete: Spotify 2020 → 2018
+- You're Beautiful — James Blunt: Spotify 2005 → 2004
+- You Only Live Once — The Strokes: Spotify 2006 → 2005
+- You Can Get It If You Really Want — Jimmy Cliff: Spotify 1972 → 1971
+- Yo soy aquél — Raphael: Spotify 1967 → 1966
+- Yeah! — USHER, Lil Jon, Ludacris: Spotify 2004 → 2003
+- With A Little Help From My Friends — Joe Cocker: Spotify 1969 → 1968
+- Wishing Well — Free: Spotify 1973 → 1972
+- When Love Takes Over — David Guetta, Kelly Rowland: Spotify 2010 → 2009
+- Whatta Man — Salt-N-Pepa, En Vogue: Spotify 1993 → 1992
+- What a Wonderful World — Joey Ramone: Spotify 2002 → 2001
+- What Makes You Beautiful — One Direction: Spotify 2012 → 2011
+- What Is Love — Haddaway: Spotify 1993 → 1992
+- What Can I Do — The Corrs, Tin Tin Out: Spotify 1998 → 1997
+- Welcome To The Jungle — Guns N' Roses: Spotify 1987 → 1986
+- We Are Young — fun., Janelle Monáe: Spotify 2012 → 2011
+- Viva la Fiesta — Paco Pil: Spotify 1994 → 1993
+- Vida de Rico — Camilo: Spotify 2021 → 2020
+- Uptown Funk — Mark Ronson, Bruno Mars: Spotify 2015 → 2014
+- Under Pressure — Queen, David Bowie: Spotify 1982 → 1981
+- Umbrella — Rihanna, JAŸ-Z: Spotify 2008 → 2007
+- Tú Me Dejaste De Querer — C. Tangana, Niño de Elche, La Húngara: Spotify 2021 → 2020
+- Turn On, Tune In, Cop Out — Freak Power: Spotify 1994 → 1993
+- Treat You Better — Shawn Mendes: Spotify 2017 → 2016
+- Too Much Heaven — Bee Gees: Spotify 1979 → 1978
+- Titanium — David Guetta, Sia: Spotify 2012 → 2011
+- Tiburon — Proyecto Uno: Spotify 1997 → 1996
+- This Is Love — will.i.am, Eva Simons: Spotify 2013 → 2012
+- This Fire — Franz Ferdinand: Spotify 2004 → 2003
+- These Days — Rudimental, Jess Glynne, Macklemore, Dan Caplen: Spotify 2019 → 2018
+- There's Nothing Holdin' Me Back — Shawn Mendes: Spotify 2017 → 2016
+- The Most Beautiful Girl In the World — Prince: Spotify 1995 → 1994
+- Thank You — Dido: Spotify 1999 → 1998
+- Te Estoy Amando Locamente — Las Grecas: Spotify 1974 → 1973
+- Te Estoy Amando Locamente — Las Grecas: Spotify 1974 → 1973
+- Take on Me — a-ha: Spotify 1985 → 1984
+- Take My Breath — The Weeknd: Spotify 2022 → 2021
+- Tacones Rojos — Sebastian Yatra: Spotify 2022 → 2021
+- Sunroof — Nicky Youre, hey daisy: Spotify 2022 → 2021
+- Sueño su Boca — Raul: Spotify 2001 → 2000
+- Soy lo Que Me Das — Chenoa: Spotify 2004 → 2003
+- Someday — The Strokes: Spotify 2001 → 2000
+- Solamente tú — Pablo Alborán: Spotify 2011 → 2010
+- Sobre Un Vidrio Mojado — Los Secretos: Spotify 1981 → 1980
+- Sleeping In My Car — Roxette: Spotify 1994 → 1993
+- Si Antes Te Hubiera Conocido — KAROL G: Spotify 2025 → 2024
+- Shout To The Top — The Style Council, Jay Mark: Spotify 1985 → 1984
+- Shout — Tears For Fears: Spotify 1985 → 1984
+- Should I Stay or Should I Go — The Clash: Spotify 1982 → 1981
+- Shape of My Heart — Backstreet Boys: Spotify 2000 → 1999
+- Scream & Shout — will.i.am, Britney Spears: Spotify 2013 → 2012
+- Scatman (ski-ba-bop-ba-dop-bop) — Scatman John: Spotify 1995 → 1994
+- Scars To Your Beautiful — Alessia Cara: Spotify 2016 → 2015
+- Say You, Say Me — Lionel Richie: Spotify 1986 → 1985
+- Say My Name — Destiny's Child: Spotify 1999 → 1998
+- Save Your Tears — The Weeknd: Spotify 2020 → 2019
+- Samba de Janeiro — Bellini: Spotify 1997 → 1996
+- Rude — MAGIC!: Spotify 2014 → 2013
+- Rolling in the Deep — Adele: Spotify 2011 → 2010
+- Rebel Rebel — David Bowie: Spotify 1974 → 1973
+- Propuesta Indecente — Romeo Santos: Spotify 2014 → 2013
+- Porfa no te vayas — Beret, Morat: Spotify 2022 → 2021
+- Picky — Joey Montana: Spotify 2016 → 2015
+- Paradise City — Guns N' Roses: Spotify 1987 → 1986
+- Para No Verte Más — La Mosca: Spotify 2000 → 1999
+- Pan y mantequilla — Efecto Pasillo: Spotify 2013 → 2012
+- PROVENZA — KAROL G: Spotify 2023 → 2022
+- PLAYA DEL INGLÉS — Quevedo, Myke Towers: Spotify 2023 → 2022
+- Ordinary — Alex Warren: Spotify 2025 → 2024
+- Ooh La — The Kooks: Spotify 2006 → 2005
+- On Broadway — The Drifters: Spotify 1964 → 1963
+- Nunca Estoy — C. Tangana: Spotify 2021 → 2020
+- No me crees — Efecto Mariposa, Javier Ojeda: Spotify 2006 → 2005
+- No importa que llueva — Efecto Pasillo: Spotify 2013 → 2012
+- No Woman No Cry — Bob Marley & The Wailers: Spotify 1974 → 1973
+- Never Can Say Goodbye — Gloria Gaynor: Spotify 1975 → 1974
+- Naive — The Kooks: Spotify 2006 → 2005
+- Nada Fue Un Error — Coti, Andrés Calamaro: Spotify 2003 → 2002
+- Nací Orishas — Orishas: Spotify 2005 → 2004
+- My Heart Will Go On — Céline Dion: Spotify 1997 → 1996
+- My Girl — The Temptations: Spotify 1965 → 1964
+- Murder On The Dancefloor — Sophie Ellis-Bextor: Spotify 2002 → 2001
+- Moving — Macaco: Spotify 2009 → 2008
+- Mon Amour — zzoilo, Aitana: Spotify 2021 → 2020
+- Mis Manos en Tu Cintura — Salvatore Adamo: Spotify 1995 → 1994
+- Mi Religión — Nil Moliner: Spotify 2020 → 2019
+- Mi Nuevo Vicio — Paulina Rubio, Morat: Spotify 2016 → 2015
+- Mercy — Duffy: Spotify 2008 → 2007
+- Me quedaré solo — Amistades Peligrosas: Spotify 1996 → 1995
+- Me and Bobby McGee — Janis Joplin: Spotify 1971 → 1970
+- Maníaca — Abraham Mateo: Spotify 2024 → 2023
+- Makeba — Jain: Spotify 2016 → 2015
+- MMMBop — Hanson: Spotify 1997 → 1996
+- Love Me Do — The Beatles: Spotify 1963 → 1962
+- Love Is All Around — Wet Wet Wet: Spotify 1995 → 1994
+- Lost on You — LP: Spotify 2016 → 2015
+- Live Forever — Oasis: Spotify 1994 → 1993
+- Let's Fall in Love for the Night — FINNEAS: Spotify 2019 → 2018
+- Let It Be — The Beatles: Spotify 1970 → 1969
+- Last Nite — The Strokes: Spotify 2001 → 2000
+- Last Dance — Donna Summer: Spotify 1979 → 1978
+- Lady (Hear Me Tonight) — Modjo: Spotify 2001 → 2000
+- La Gozadera — Gente De Zona, Marc Anthony: Spotify 2016 → 2015
+- La Cintura — Alvaro Soler: Spotify 2019 → 2018
+- La Bicicleta — Carlos Vives, Shakira: Spotify 2017 → 2016
+- La Bamba — Ritchie Valens: Spotify 1959 → 1958
+- La Bachata — Manuel Turizo: Spotify 2023 → 2022
+- LAS 12 — Ana Mena, Belinda: Spotify 2023 → 2022
+- LA REINA — Lola Indigo, Maria Becerra, Villano Antillano: Spotify 2025 → 2024
+- LA FAMA — ROSALÍA, The Weeknd: Spotify 2022 → 2021
+- Know Your Enemy — Rage Against The Machine: Spotify 1992 → 1991
+- Killing Strangers — Marilyn Manson: Spotify 2015 → 2014
+- Killing In The Name — Rage Against The Machine: Spotify 1992 → 1991
+- Jesus, Etc. — Wilco: Spotify 2002 → 2001
+- Jailhouse Rock — Elvis Presley: Spotify 1958 → 1957
+- It's a Long Way to the Top (If You Wanna Rock 'N' Roll) — AC/DC: Spotify 1976 → 1975
+- Is This Love — Bob Marley & The Wailers: Spotify 1978 → 1977
+- Informer — Snow: Spotify 1993 → 1992
+- In the Summertime — Mungo Jerry: Spotify 1971 → 1970
+- In Da Club — 50 Cent: Spotify 2003 → 2002
+- I'm a Believer — The Monkees: Spotify 1967 → 1966
+- I'm Too Sexy — Right Said Fred: Spotify 1992 → 1991
+- I Want You — Savage Garden: Spotify 1997 → 1996
+- I Predict A Riot — Kaiser Chiefs: Spotify 2005 → 2004
+- I Love It — Icona Pop, Charli xcx: Spotify 2013 → 2012
+- I Like to Move It — Reel 2 Real, Erick Morillo, The Mad Stuntman: Spotify 1994 → 1993
+- I Gotta Feeling — Black Eyed Peas: Spotify 2009 → 2008
+- I Got You (I Feel Good) — James Brown & The Famous Flames: Spotify 1966 → 1965
+- Héroe de leyenda — Heroes Del Silencio: Spotify 1988 → 1987
+- Hysteria — Muse: Spotify 2003 → 2002
+- Hoy tengo ganas de ti — Miguel Gallardo: Spotify 1976 → 1975
+- How You Remind Me — Nickelback: Spotify 2001 → 2000
+- Hold On — Alabama Shakes: Spotify 2012 → 2011
+- Hold Me Now — Thompson Twins: Spotify 1984 → 1983
+- High and Dry — Radiohead: Spotify 1995 → 1994
+- High — Maria Becerra, TINI, Lola Indigo: Spotify 2020 → 2019
+- Hey Mama — David Guetta, AFROJACK, Bebe Rexha, Nicki Minaj: Spotify 2015 → 2014
+- Hey DJ — CNCO, Yandel: Spotify 2018 → 2017
+- Hello — Martin Solveig, Dragonette: Spotify 2011 → 2010
+- Have You Ever Really Loved A Woman? — Bryan Adams: Spotify 1996 → 1995
+- Havana — Camila Cabello, Young Thug: Spotify 2018 → 2017
+- Happy Together — The Turtles: Spotify 1967 → 1966
+- Happy — Pharrell Williams: Spotify 2014 → 2013
+- Hallelujah, I Love Her So — Ray Charles: Spotify 1957 → 1956
+- Grita — Melon Diesel: Spotify 2001 → 2000
+- Got 2 Luv U — Sean Paul, Alexis Jordan: Spotify 2012 → 2011
+- Good Feeling — Flo Rida: Spotify 2012 → 2011
+- Go Your Own Way — Fleetwood Mac: Spotify 1977 → 1976
+- Girls Like You — Maroon 5, Cardi B: Spotify 2018 → 2017
+- Get Back — The Beatles: Spotify 1970 → 1969
+- Fuck You — Lily Allen: Spotify 2009 → 2008
+- Freed From Desire — Gala, Molella, Phil Jay: Spotify 1997 → 1996
+- Free — Ultra Naté: Spotify 1998 → 1997
+- Felices los 4 — Maluma: Spotify 2018 → 2017
+- Ex's & Oh's — Elle King: Spotify 2015 → 2014
+- Everybody's Changing — Keane: Spotify 2004 → 2003
+- Ese Hombre — Rocío Jurado: Spotify 1979 → 1978
+- Escuela de Calor — Radio Futura: Spotify 1984 → 1983
+- Eloise — Barry Ryan: Spotify 1969 → 1968
+- El río — Miguel Ríos: Spotify 1969 → 1968
+- El imperio contraataca — LOS NIKIS: Spotify 1986 → 1985
+- El Mismo Sol — Alvaro Soler: Spotify 2016 → 2015
+- El Garrotin — Smash: Spotify 1972 → 1971
+- El Fin del Mundo — La La Love You, Axolotes Mexicanos: Spotify 2020 → 2019
+- El Encuentro — Alizzz, Amaia: Spotify 2021 → 2020
+- El Baile del Gorila — Melody: Spotify 2001 → 2000
+- Déjame — Los Secretos: Spotify 1981 → 1980
+- Duele El Amor — Aleks Syntek, Ana Torroja: Spotify 2004 → 2003
+- Dreams — The Cranberries: Spotify 1993 → 1992
+- Don't Stop The Music — Rihanna: Spotify 2008 → 2007
+- Don't Start Now — Dua Lipa: Spotify 2020 → 2019
+- Don't Know Why — Norah Jones: Spotify 2002 → 2001
+- Don't Go Yet — Camila Cabello: Spotify 2022 → 2021
+- Don't Go — Yazoo: Spotify 1982 → 1981
+- Don't Get Me Wrong — Pretenders: Spotify 1987 → 1986
+- Derroche — Ana Belén: Spotify 1994 → 1993
+- Demasiadas Mujeres — C. Tangana: Spotify 2021 → 2020
+- Dear Future Husband — Meghan Trainor: Spotify 2015 → 2014
+- Day 'N' Nite (Nightmare) — Kid Cudi: Spotify 2009 → 2008
+- Danza Kuduro — Don Omar, Lucenzo: Spotify 2011 → 2010
+- D.I.S.C.O. — Ottawan: Spotify 1980 → 1979
+- Cuatro elementos — La Musicalité, El Sueño de Morfeo: Spotify 2010 → 2009
+- Cry Baby — Janis Joplin: Spotify 1971 → 1970
+- Creep — Radiohead: Spotify 1993 → 1992
+- Crazy — Gnarls Barkley, CeeLo Green, Danger Mouse: Spotify 2007 → 2006
+- Could You Be Loved — Bob Marley & The Wailers: Spotify 1980 → 1979
+- Corazón — Maluma, Nego do Borel: Spotify 2018 → 2017
+- Como Yo Te Amo — Rocío Jurado: Spotify 1979 → 1978
+- Common People — Pulp: Spotify 1995 → 1994
+- Comiendote a Besos — Rozalén: Spotify 2013 → 2012
+- Cold Hard Bitch — Jet: Spotify 2003 → 2002
+- Club Can't Handle Me — Flo Rida, David Guetta: Spotify 2010 → 2009
+- Clint Eastwood — Gorillaz, Del The Funky Homosapien: Spotify 2001 → 2000
+- Clima Tropical — Dani Fernández: Spotify 2022 → 2021
+- Chulo pt.2 — Bad Gyal, Tokischa, Young Miko: Spotify 2024 → 2023
+- Chow Chow — Mojinos Escozios: Spotify 1999 → 1998
+- Cheerleader — OMI, felix jaehn: Spotify 2015 → 2014
+- Cheap Thrills — Sia: Spotify 2016 → 2015
+- Chasing Cars — Snow Patrol: Spotify 2006 → 2005
+- Chantaje — Shakira, Maluma: Spotify 2017 → 2016
+- Cartita de Amor — Niña Pastori: Spotify 1999 → 1998
+- Cantaloop (Flip Fantasia) — Us3, Rahsaan, Gerard Presencer: Spotify 1993 → 1992
+- Canción Bonita — Carlos Vives, Ricky Martin: Spotify 2022 → 2021
+- Can't Stop — Red Hot Chili Peppers: Spotify 2002 → 2001
+- Can't Hold Us — Macklemore, Ryan Lewis, Macklemore & Ryan Lewis, Ray Dalton: Spotify 2012 → 2011
+- Can't Get You out of My Head — Kylie Minogue: Spotify 2002 → 2001
+- Can't Get Enough Of Your Love, Babe — Barry White: Spotify 1974 → 1973
+- Call Me Maybe — Carly Rae Jepsen: Spotify 2012 → 2011
+- Cake By The Ocean — DNCE: Spotify 2016 → 2015
+- Burning Love — Elvis Presley: Spotify 1973 → 1972
+- Budapest — George Ezra: Spotify 2014 → 2013
+- Brown Sugar — The Rolling Stones: Spotify 1971 → 1970
+- Brown Sugar — The Rolling Stones: Spotify 1971 → 1970
+- Bring Me To Life — Evanescence: Spotify 2003 → 2002
+- Breathe — The Prodigy: Spotify 1997 → 1996
+- Breakout — Swing Out Sister: Spotify 1987 → 1986
+- Break Your Heart — Taio Cruz, Ludacris: Spotify 2010 → 2009
+- Brass in Pocket — Pretenders: Spotify 1980 → 1979
+- Boombastic — Shaggy: Spotify 1995 → 1994
+- Boom, Boom, Boom, Boom!! — Vengaboys: Spotify 1999 → 1998
+- Bombtrack — Rage Against The Machine: Spotify 1992 → 1991
+- Blue (Da Ba Dee) — Eiffel 65, Gabry Ponte: Spotify 1999 → 1998
+- Blinding Lights — The Weeknd: Spotify 2020 → 2019
+- Be My Baby — The Ronettes: Spotify 1964 → 1963
+- Basket Case — Green Day: Spotify 1994 → 1993
+- Bad Dreams — Teddy Swims: Spotify 2025 → 2024
+- Bad Day — Daniel Powter: Spotify 2005 → 2004
+- Back for Good — Take That: Spotify 1995 → 1994
+- Baby, I Love You — The Ronettes: Spotify 1964 → 1963
+- Azul — Cristian Castro: Spotify 2002 → 2001
+- Ayo Technology — Milow: Spotify 2009 → 2008
+- Ay Mamá — Rigoberta Bandini: Spotify 2022 → 2021
+- Attention — Charlie Puth: Spotify 2018 → 2017
+- Ateo — C. Tangana, NATHY PELUSO: Spotify 2022 → 2021
+- Antes Que Ver El Sol — Coti, Dani Martín: Spotify 2003 → 2002
+- Am I Wrong — Nico & Vinz: Spotify 2014 → 2013
+- Always On My Mind — Elvis Presley: Spotify 1973 → 1972
+- Alors on danse — Stromae: Spotify 2010 → 2009
+- All Together Now — The Farm: Spotify 1991 → 1990
+- All The Things She Said — t.A.T.u.: Spotify 2002 → 2001
+- All That She Wants — Ace of Base: Spotify 1993 → 1992
+- All About That Bass — Meghan Trainor: Spotify 2015 → 2014
+- Al Aire — Morat: Spotify 2021 → 2020
+- Accidentally In Love — Counting Crows: Spotify 2004 → 2003
+- A-Punk — Vampire Weekend: Spotify 2008 → 2007
+- A tu vera — Lola Flores: Spotify 1991 → 1990
+- A este lado de la carretera — Danza Invisible: Spotify 1989 → 1988
+- 99 Red Balloons — Nena: Spotify 1984 → 1983
+- 7 Years — Lukas Graham: Spotify 2016 → 2015
+- .intoodeep. — Dead Poet Society: Spotify 2021 → 2020
+- ...Baby One More Time — Britney Spears: Spotify 1999 → 1998
+- (We're Gonna) Rock Around The Clock — Bill Haley & His Comets: Spotify 1955 → 1954
