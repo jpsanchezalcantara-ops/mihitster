@@ -125,7 +125,8 @@ code{background:#1b0a37;padding:2px 6px;border-radius:6px;overflow-wrap:anywhere
 const $ = id => document.getElementById(id);
 const SCOPES = 'user-modify-playback-state user-read-playback-state user-read-currently-playing';
 const REDIRECT = location.origin + location.pathname;
-const DB_URL = 'https://hitster.jumboplay.com/hitster-assets/gameset_database.json';
+const DB_URLS = ['gameset_database.json', 'https://hitster.jumboplay.com/hitster-assets/gameset_database.json'];
+let triedAuto = false;
 
 /* ---------- almacenamiento ---------- */
 const ls = {
@@ -214,11 +215,12 @@ async function saveDb(raw) {
 async function dbAuto() {
   $('dbState').textContent = 'Descargando…';
   try {
-    const r = await fetch(DB_URL);
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    await saveDb(await r.json());
+    let raw = null;
+    for (const u of DB_URLS) { try { const r = await fetch(u, { cache: 'no-cache' }); if (r.ok) { raw = await r.json(); break; } } catch {} }
+    if (!raw) throw new Error('sin datos');
+    await saveDb(raw);
   } catch (e) {
-    $('dbState').textContent = 'La descarga automática está bloqueada por el servidor de Hitster. Usa la opción del archivo de abajo.';
+    $('dbState').textContent = 'No se pudo descargar automáticamente. Usa la opción del archivo de abajo.';
   }
 }
 async function dbFile(f) {
@@ -392,6 +394,7 @@ function render() {
   $('stepClient').classList.toggle('hidden', hasClient);
   $('stepLogin').classList.toggle('hidden', !hasClient || hasTok);
   $('stepDb').classList.toggle('hidden', !hasClient || !hasTok || hasDb);
+  if (hasClient && hasTok && !hasDb && !triedAuto) { triedAuto = true; dbAuto(); }
   if (hasClient && hasTok && hasDb) { if (view === 'setup' || !view) go('scan'); }
   else go('setup');
 }
