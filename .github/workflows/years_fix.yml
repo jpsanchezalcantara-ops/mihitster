@@ -1,0 +1,31 @@
+name: Repaso de años cambiados
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  years:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - name: Revisar años
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 tools/years_fix.py
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -f years.json ] && git add years.json
+          [ -f years_report.md ] && git add years_report.md
+          [ -f fixed.json ] && git add fixed.json
+          git diff --cached --quiet || (git commit -m "Repaso de años terminado" && (git pull --rebase || true) && git push)
+      - name: Republicar la web
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/pages/builds || true
