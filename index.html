@@ -43,13 +43,20 @@ label{display:block;font-weight:700;margin:14px 0 6px}
 .big{font-size:20px;min-height:66px;width:100%}
 ol{padding-left:20px;margin:8px 0}ol li{margin:6px 0}
 code{background:#1b0a37;padding:2px 6px;border-radius:6px;overflow-wrap:anywhere;font-size:14px}
+.hdr{display:flex;gap:8px}
+.qrbox{background:#fff;border-radius:24px;padding:18px;width:min(84vw,360px);margin:0 auto}
+.qrbox svg{display:block;width:100%;height:auto}
+.back{text-align:center;background:var(--card);border-radius:24px;padding:20px}
+.back .y{font-size:56px;font-weight:900;color:var(--yellow);line-height:1}
+.back .t{font-size:20px;font-weight:800;margin-top:8px}
+.back .a{color:var(--soft)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <header>
   <h1>Mi <span>Hitster</span></h1>
-  <button class="icon" id="bSettings" aria-label="Ajustes">⚙ Ajustes</button>
+  <div class="hdr"><button class="icon" id="bMode">🃏 Baraja</button><button class="icon" id="bSettings" aria-label="Ajustes">⚙</button></div>
 </header>
 <main>
   <div id="msg" class="err hidden" role="alert"></div>
@@ -100,6 +107,20 @@ code{background:#1b0a37;padding:2px 6px;border-radius:6px;overflow-wrap:anywhere
     </div>
   </section>
 
+  <!-- BARAJA DIGITAL -->
+  <section id="vDeck" class="hidden">
+    <p class="muted" style="text-align:center;margin:0 0 10px" id="dInfo"></p>
+    <div class="qrbox" id="dQr"></div>
+    <div style="display:grid;gap:12px;margin-top:18px">
+      <button id="bDraw" class="pink big">🎲 Siguiente carta</button>
+      <button id="bAnswer" class="ghost">Ver respuesta</button>
+    </div>
+    <div id="dBack" class="back hidden" style="margin-top:14px">
+      <div class="y" id="dY"></div><div class="t" id="dT"></div><div class="a" id="dA"></div>
+    </div>
+    <button id="bShuffle" class="icon" style="width:100%;margin-top:18px">Barajar de nuevo (vuelven a salir todas)</button>
+  </section>
+
   <!-- AJUSTES -->
   <section id="vSettings" class="panel hidden">
     <h2>Ajustes</h2>
@@ -120,6 +141,7 @@ code{background:#1b0a37;padding:2px 6px;border-radius:6px;overflow-wrap:anywhere
 </main>
 
 <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -383,22 +405,61 @@ async function loadDevices() {
   } catch (e) { handleErr(e); }
 }
 
+/* ---------- baraja digital ---------- */
+const deckMode = () => ls.get('mode') === 'deck';
+let card = ls.get('deckCard', null);   // {sku, num, id}
+function newCard() {
+  const sku = ls.get('set'), set = DB && DB.sets[sku];
+  if (!set) { showMsg('Elige la edición de cartas en Ajustes.'); return; }
+  const usedAll = ls.get('deckUsed', {}), used = usedAll[sku] || [];
+  let free = Object.keys(set.c).filter(n => !used.includes(n));
+  if (!free.length) { used.length = 0; free = Object.keys(set.c); showMsg('Se habían acabado las cartas: baraja reiniciada.'); } else showMsg('');
+  const num = free[Math.floor(Math.random() * free.length)];
+  used.push(num); usedAll[sku] = used; ls.set('deckUsed', usedAll);
+  card = { sku, num, id: set.c[num] }; ls.set('deckCard', card);
+  showCard();
+}
+function showCard() {
+  $('dBack').classList.add('hidden');
+  if (!card || !DB || !DB.sets[card.sku]) { if (DB) newCard(); return; }
+  const set = DB.sets[card.sku], used = (ls.get('deckUsed', {})[card.sku] || []).length;
+  const q = qrcode(0, 'M'); q.addData('http://www.hitstergame.com/es/' + card.sku + '/' + card.num); q.make();
+  $('dQr').innerHTML = q.createSvgTag({ cellSize: 8, margin: 2, scalable: true });
+  $('dInfo').textContent = set.n + ' · carta ' + used + ' de ' + Object.keys(set.c).length;
+}
+$('bDraw').onclick = () => { newCard(); window.scrollTo(0, 0); };
+$('bAnswer').onclick = async () => {
+  if (!ls.get('tok')) { showMsg('Para ver la respuesta, este móvil tiene que iniciar sesión con Spotify (Ajustes → Escáner → Iniciar sesión).'); return; }
+  let t = null;
+  try { t = await api('/tracks/' + card.id); } catch {}
+  if (!t || !t.name) { try { const s = await api('/me/player'); if (s && s.item && s.item.id === card.id) t = s.item; } catch {} }
+  if (!t) { showMsg('No pude leer la respuesta de Spotify. Escanea la carta primero y vuelve a probar.'); return; }
+  showMsg('');
+  $('dY').textContent = ((t.album && t.album.release_date) || '').slice(0, 4) || '¿?';
+  $('dT').textContent = t.name; $('dA').textContent = (t.artists || []).map(a => a.name).join(', ');
+  $('dBack').classList.remove('hidden');
+};
+$('bShuffle').onclick = () => { const u = ls.get('deckUsed', {}); delete u[ls.get('set')]; ls.set('deckUsed', u); newCard(); };
+$('bMode').onclick = () => { ls.set('mode', deckMode() ? 'scan' : 'deck'); showMsg(''); view = ''; render(); };
+
 /* ---------- vistas ---------- */
 let view = '';
 function go(v) {
   view = v;
-  for (const id of ['vSetup', 'vScan', 'vPlay', 'vSettings']) $(id).classList.add('hidden');
-  $({ setup: 'vSetup', scan: 'vScan', play: 'vPlay', settings: 'vSettings' }[v]).classList.remove('hidden');
+  for (const id of ['vSetup', 'vScan', 'vPlay', 'vSettings', 'vDeck']) $(id).classList.add('hidden');
+  $({ setup: 'vSetup', scan: 'vScan', play: 'vPlay', settings: 'vSettings', deck: 'vDeck' }[v]).classList.remove('hidden');
+  if (v === 'deck') showCard();
+  $('bMode').textContent = deckMode() ? '📷 Escáner' : '🃏 Baraja';
   if (v === 'scan') startCam(); else stopCam();
 }
 function render() {
-  const hasClient = !!ls.get('client'), hasTok = !!ls.get('tok'), hasDb = !!DB;
+  const hasClient = !!ls.get('client'), hasTok = !!ls.get('tok') || deckMode(), hasDb = !!DB;
   $('redir').textContent = REDIRECT;
   $('stepClient').classList.toggle('hidden', hasClient);
   $('stepLogin').classList.toggle('hidden', !hasClient || hasTok);
   $('stepDb').classList.toggle('hidden', !hasClient || !hasTok || hasDb);
   if (hasClient && hasTok && !hasDb && !triedAuto) { triedAuto = true; dbAuto(); }
-  if (hasClient && hasTok && hasDb) { if (view === 'setup' || !view) go('scan'); }
+  if (hasClient && hasTok && hasDb) { if (view === 'setup' || !view) go(deckMode() ? 'deck' : 'scan'); }
   else go('setup');
 }
 
